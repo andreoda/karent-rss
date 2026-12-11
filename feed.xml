@@ -5,7 +5,25 @@
     <link>https://karent.jp/album/</link>
     <description>New album releases listed on KARENT.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:36:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:00:20 +0000</lastBuildDate>
+    <item>
+      <title>pass it</title>
+      <link>https://karent.jp/album/6017</link>
+      <guid isPermaLink="true">https://karent.jp/album/6017</guid>
+      <description>Artist: NEXTLIGHT</description>
+    </item>
+    <item>
+      <title>Route C</title>
+      <link>https://karent.jp/album/6099</link>
+      <guid isPermaLink="true">https://karent.jp/album/6099</guid>
+      <description>Artist: クワガタP</description>
+    </item>
+    <item>
+      <title>頭にアルミホイル巻く</title>
+      <link>https://karent.jp/album/6107</link>
+      <guid isPermaLink="true">https://karent.jp/album/6107</guid>
+      <description>Artist: ぶりる</description>
+    </item>
     <item>
       <title>Mystery</title>
       <link>https://karent.jp/album/5990</link>
@@ -167,24 +185,6 @@
       <link>https://karent.jp/album/6015</link>
       <guid isPermaLink="true">https://karent.jp/album/6015</guid>
       <description>Artist: NEXTLIGHT</description>
-    </item>
-    <item>
-      <title>病み上がりポップス</title>
-      <link>https://karent.jp/album/6063</link>
-      <guid isPermaLink="true">https://karent.jp/album/6063</guid>
-      <description>Artist: シシド</description>
-    </item>
-    <item>
-      <title>Garakuta Archives vol.5</title>
-      <link>https://karent.jp/album/6066</link>
-      <guid isPermaLink="true">https://karent.jp/album/6066</guid>
-      <description>Artist: No.D</description>
-    </item>
-    <item>
-      <title>オン</title>
-      <link>https://karent.jp/album/6067</link>
-      <guid isPermaLink="true">https://karent.jp/album/6067</guid>
-      <description>Artist: snarewaves</description>
     </item>
   </channel>
 </rss>
