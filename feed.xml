@@ -5,7 +5,31 @@
     <link>https://karent.jp/album/</link>
     <description>New album releases listed on KARENT.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:53:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:31:28 +0000</lastBuildDate>
+    <item>
+      <title>デマ</title>
+      <link>https://karent.jp/album/6108</link>
+      <guid isPermaLink="true">https://karent.jp/album/6108</guid>
+      <description>Artist: ざんぎ</description>
+    </item>
+    <item>
+      <title>Azur</title>
+      <link>https://karent.jp/album/6109</link>
+      <guid isPermaLink="true">https://karent.jp/album/6109</guid>
+      <description>Artist: kr-KuuRa</description>
+    </item>
+    <item>
+      <title>ショー</title>
+      <link>https://karent.jp/album/6110</link>
+      <guid isPermaLink="true">https://karent.jp/album/6110</guid>
+      <description>Artist: snarewaves</description>
+    </item>
+    <item>
+      <title>HAPPY ICECREAM BOX</title>
+      <link>https://karent.jp/album/6111</link>
+      <guid isPermaLink="true">https://karent.jp/album/6111</guid>
+      <description>Artist: irucaice</description>
+    </item>
     <item>
       <title>FinGErtip Amusement</title>
       <link>https://karent.jp/album/6091</link>
@@ -161,30 +185,6 @@
       <link>https://karent.jp/album/6068</link>
       <guid isPermaLink="true">https://karent.jp/album/6068</guid>
       <description>Artist: blues</description>
-    </item>
-    <item>
-      <title>ザンネン賞</title>
-      <link>https://karent.jp/album/6070</link>
-      <guid isPermaLink="true">https://karent.jp/album/6070</guid>
-      <description>Artist: しゃいと</description>
-    </item>
-    <item>
-      <title>冷たいな</title>
-      <link>https://karent.jp/album/6071</link>
-      <guid isPermaLink="true">https://karent.jp/album/6071</guid>
-      <description>Artist: ごめんなさいが言えなくて</description>
-    </item>
-    <item>
-      <title>Pinky Blue</title>
-      <link>https://karent.jp/album/6030</link>
-      <guid isPermaLink="true">https://karent.jp/album/6030</guid>
-      <description>Artist: めろくる</description>
-    </item>
-    <item>
-      <title>ジェスチャ</title>
-      <link>https://karent.jp/album/6019</link>
-      <guid isPermaLink="true">https://karent.jp/album/6019</guid>
-      <description>Artist: DECO*27</description>
     </item>
   </channel>
 </rss>
