@@ -5,7 +5,43 @@
     <link>https://karent.jp/album/</link>
     <description>New album releases listed on KARENT.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:17:16 +0000</lastBuildDate>
+    <item>
+      <title>Velvet Hunger</title>
+      <link>https://karent.jp/album/6087</link>
+      <guid isPermaLink="true">https://karent.jp/album/6087</guid>
+      <description>Artist: ねじ式</description>
+    </item>
+    <item>
+      <title>ラストライト・ステラ</title>
+      <link>https://karent.jp/album/6095</link>
+      <guid isPermaLink="true">https://karent.jp/album/6095</guid>
+      <description>Artist: 打打だいず</description>
+    </item>
+    <item>
+      <title>みにくいおとなになりました</title>
+      <link>https://karent.jp/album/6106</link>
+      <guid isPermaLink="true">https://karent.jp/album/6106</guid>
+      <description>Artist: 長谷川迷子</description>
+    </item>
+    <item>
+      <title>オール アボード</title>
+      <link>https://karent.jp/album/6113</link>
+      <guid isPermaLink="true">https://karent.jp/album/6113</guid>
+      <description>Artist: snarewaves</description>
+    </item>
+    <item>
+      <title>CALLING!!</title>
+      <link>https://karent.jp/album/6114</link>
+      <guid isPermaLink="true">https://karent.jp/album/6114</guid>
+      <description>Artist: めろくる</description>
+    </item>
+    <item>
+      <title>林檎華憐歌（feat. 初音ミク）</title>
+      <link>https://karent.jp/album/6191</link>
+      <guid isPermaLink="true">https://karent.jp/album/6191</guid>
+      <description>Artist: KARENT</description>
+    </item>
     <item>
       <title>はなびらのまい</title>
       <link>https://karent.jp/album/5989</link>
@@ -149,42 +185,6 @@
       <link>https://karent.jp/album/6002</link>
       <guid isPermaLink="true">https://karent.jp/album/6002</guid>
       <description>Artist: ぐちり</description>
-    </item>
-    <item>
-      <title>ねぇ、チャッピー。</title>
-      <link>https://karent.jp/album/6072</link>
-      <guid isPermaLink="true">https://karent.jp/album/6072</guid>
-      <description>Artist: Adeliae</description>
-    </item>
-    <item>
-      <title>TANIA/紬</title>
-      <link>https://karent.jp/album/6073</link>
-      <guid isPermaLink="true">https://karent.jp/album/6073</guid>
-      <description>Artist: nakanoise</description>
-    </item>
-    <item>
-      <title>スデュメルリ、テュ。二〇二六</title>
-      <link>https://karent.jp/album/6074</link>
-      <guid isPermaLink="true">https://karent.jp/album/6074</guid>
-      <description>Artist: IMO</description>
-    </item>
-    <item>
-      <title>エヴィバディセィアイドンノゥ</title>
-      <link>https://karent.jp/album/6075</link>
-      <guid isPermaLink="true">https://karent.jp/album/6075</guid>
-      <description>Artist: 海風太陽</description>
-    </item>
-    <item>
-      <title>第五列</title>
-      <link>https://karent.jp/album/6028</link>
-      <guid isPermaLink="true">https://karent.jp/album/6028</guid>
-      <description>Artist: Sohbana</description>
-    </item>
-    <item>
-      <title>IT'S YOUR DREAM</title>
-      <link>https://karent.jp/album/6009</link>
-      <guid isPermaLink="true">https://karent.jp/album/6009</guid>
-      <description>Artist: R O C K Y</description>
     </item>
   </channel>
 </rss>
