@@ -5,7 +5,25 @@
     <link>https://karent.jp/album/</link>
     <description>New album releases listed on KARENT.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:57:48 +0000</lastBuildDate>
+    <item>
+      <title>プロジェクトセカイ カラフルステージ！ feat. 初音ミク WORLD LINK ALBUM</title>
+      <link>https://karent.jp/album/6103</link>
+      <guid isPermaLink="true">https://karent.jp/album/6103</guid>
+      <description>Artist: プロジェクトセカイ</description>
+    </item>
+    <item>
+      <title>オブリエット</title>
+      <link>https://karent.jp/album/6115</link>
+      <guid isPermaLink="true">https://karent.jp/album/6115</guid>
+      <description>Artist: szri</description>
+    </item>
+    <item>
+      <title>REVOKE</title>
+      <link>https://karent.jp/album/6117</link>
+      <guid isPermaLink="true">https://karent.jp/album/6117</guid>
+      <description>Artist: eco</description>
+    </item>
     <item>
       <title>ダンサーインザバニー</title>
       <link>https://karent.jp/album/6005</link>
@@ -167,24 +185,6 @@
       <link>https://karent.jp/album/6079</link>
       <guid isPermaLink="true">https://karent.jp/album/6079</guid>
       <description>Artist: しいか</description>
-    </item>
-    <item>
-      <title>美食家</title>
-      <link>https://karent.jp/album/6080</link>
-      <guid isPermaLink="true">https://karent.jp/album/6080</guid>
-      <description>Artist: かしこ。</description>
-    </item>
-    <item>
-      <title>アフターグロウ</title>
-      <link>https://karent.jp/album/6083</link>
-      <guid isPermaLink="true">https://karent.jp/album/6083</guid>
-      <description>Artist: うどんタイマーP</description>
-    </item>
-    <item>
-      <title>探o-o偵</title>
-      <link>https://karent.jp/album/6082</link>
-      <guid isPermaLink="true">https://karent.jp/album/6082</guid>
-      <description>Artist: 39ch</description>
     </item>
   </channel>
 </rss>
