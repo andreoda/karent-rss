@@ -5,7 +5,43 @@
     <link>https://karent.jp/album/</link>
     <description>New album releases listed on KARENT.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:54:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:59:49 +0000</lastBuildDate>
+    <item>
+      <title>MINE MINE</title>
+      <link>https://karent.jp/album/6065</link>
+      <guid isPermaLink="true">https://karent.jp/album/6065</guid>
+      <description>Artist: Capchii</description>
+    </item>
+    <item>
+      <title>RED</title>
+      <link>https://karent.jp/album/6088</link>
+      <guid isPermaLink="true">https://karent.jp/album/6088</guid>
+      <description>Artist: regulus</description>
+    </item>
+    <item>
+      <title>万々災</title>
+      <link>https://karent.jp/album/6119</link>
+      <guid isPermaLink="true">https://karent.jp/album/6119</guid>
+      <description>Artist: 幽霊一文字</description>
+    </item>
+    <item>
+      <title>チェーンジ</title>
+      <link>https://karent.jp/album/6120</link>
+      <guid isPermaLink="true">https://karent.jp/album/6120</guid>
+      <description>Artist: snarewaves</description>
+    </item>
+    <item>
+      <title>ワールドメイクスミー</title>
+      <link>https://karent.jp/album/6122</link>
+      <guid isPermaLink="true">https://karent.jp/album/6122</guid>
+      <description>Artist: Mused</description>
+    </item>
+    <item>
+      <title>Eon</title>
+      <link>https://karent.jp/album/6123</link>
+      <guid isPermaLink="true">https://karent.jp/album/6123</guid>
+      <description>Artist: 書店太郎</description>
+    </item>
     <item>
       <title>プロジェクトセカイ カラフルステージ！ feat. 初音ミク WORLD LINK ALBUM</title>
       <link>https://karent.jp/album/6103</link>
@@ -149,42 +185,6 @@
       <link>https://karent.jp/album/6090</link>
       <guid isPermaLink="true">https://karent.jp/album/6090</guid>
       <description>Artist: イルマ</description>
-    </item>
-    <item>
-      <title>キーウィ</title>
-      <link>https://karent.jp/album/6092</link>
-      <guid isPermaLink="true">https://karent.jp/album/6092</guid>
-      <description>Artist: 卓球少年</description>
-    </item>
-    <item>
-      <title>ハイパーリンク</title>
-      <link>https://karent.jp/album/6016</link>
-      <guid isPermaLink="true">https://karent.jp/album/6016</guid>
-      <description>Artist: NEXTLIGHT</description>
-    </item>
-    <item>
-      <title>Breakthrough!</title>
-      <link>https://karent.jp/album/6069</link>
-      <guid isPermaLink="true">https://karent.jp/album/6069</guid>
-      <description>Artist: d0tc0mmie</description>
-    </item>
-    <item>
-      <title>CHRONICA ROUGE</title>
-      <link>https://karent.jp/album/6076</link>
-      <guid isPermaLink="true">https://karent.jp/album/6076</guid>
-      <description>Artist: hinayukki@仕事してP</description>
-    </item>
-    <item>
-      <title>ゆうれいの犬</title>
-      <link>https://karent.jp/album/6078</link>
-      <guid isPermaLink="true">https://karent.jp/album/6078</guid>
-      <description>Artist: 現うつく死</description>
-    </item>
-    <item>
-      <title>カプセル</title>
-      <link>https://karent.jp/album/6079</link>
-      <guid isPermaLink="true">https://karent.jp/album/6079</guid>
-      <description>Artist: しいか</description>
     </item>
   </channel>
 </rss>
